@@ -1,0 +1,25 @@
+﻿# Python Virtual Environment & Cache
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Folder Dataset Besar (Hapus baris ini jika datasetmu kecil < 50MB dan ingin diupload)
+dataset/
+datasets/
+images/
+train/
+valid/
+test/
+
+# File sementara & IDE
+.vscode/
+*.zip
+*.rar
+
+.pio/
+build/
+*.bin
+*.elf
